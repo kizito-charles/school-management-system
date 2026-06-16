@@ -1,9 +1,3 @@
-Head Teacher login
-Teacher accounts for each class
-CBC assessment records
-Report card generation (PDF)
-School fees management
-Excel backup and restore
 import streamlit as st
 import pandas as pd
 from io import BytesIO
